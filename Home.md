@@ -3,8 +3,6 @@
 ***
 
 ### Содержание
-* [Дифференциальные-уравнения](https://github.com/PromZona/University/wiki/Дифференциальные-уравнения)
-* [Математический анализ](https://github.com/PromZona/University/wiki/Математический-анализ)
 * [Дискретный анализ](https://github.com/PromZona/University/wiki/Дискретный-анализ)
 * [Операционные системы](https://github.com/PromZona/University/wiki/Операционные-системы)
 * [Объектно-ориентированное программирование](https://github.com/PromZona/University/wiki/Объектно-ориентированное-программирование)
