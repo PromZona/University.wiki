@@ -1,4 +1,4 @@
-### Расписание - https://mai.ru/education/schedule/detail.php?group=М8О-207Б-18
+### [Расписание](https://mai.ru/education/schedule/detail.php?group=М8О-207Б-18)
 
 ***
 
